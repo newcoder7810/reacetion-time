@@ -1,8 +1,8 @@
-<link rel="stylesheet" href="style.css">
+rel="stylesheet" href="style.css"
 body {
   text-align: center;
   font-family: Arial, sans-serif;
-  background-colour: lightgray:
+  background-color: lightgray:
 }
 
 h1 {
@@ -12,7 +12,7 @@ h1 {
 #message {
   font-size: 30px;
 }
-# startButton {
+#startButton {
   font-size: 24px;
   padding: 20px 40px;
   cursor: pointer;
