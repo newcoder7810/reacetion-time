@@ -6,30 +6,15 @@ let canClick = false;
 
 startButton.addEventListener("click", function () {
   signal.textContent = "Wait......."
+  
+  let randomDelay = Math.floor(Math.random() * 4000) + 1000;
 
   setTimeout(function () {
+    singal.textContent = "NOW!!!!!";
+    startTime = performance.now();
+    canClick = true;
+  }, randomDelay);
 
-             let count = 3;
-
-             signal.textContent = count;
-
-             const countdown = setInterval(function () {
-
-                                           count = count - 1;
-
-                                           if (count > 0) {
-                                             singal.textContent = count;
-                                           }
-
-                                           else {
-                                             clearInterval(contdown);
-                                             signal.textContent = "NOW";
-                                             startTime = performane.now();
-                                             canClick = true;
-
-                                           }
-             }, 1000);
-}, 3000);
 });
 
 signal.addEventListener("click",function() {
