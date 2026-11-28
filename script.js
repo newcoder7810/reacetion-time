@@ -1,11 +1,11 @@
-const signal = documnet .getElementById("message");
-const startButton = documnet .getElementById("startButton");
+const signal = documentt .getElementById("message");
+const startButton = document .getElementById("startButton");
 
 let startTime;
 let canClick = false;
 
 startButton.addEventListener("click", function () {
-  signal.textContent = "Wait......."}
+  signal.textContent = "Wait......."
 
   setTimeout(function () {
 
@@ -30,9 +30,9 @@ startButton.addEventListener("click", function () {
                                            }
              }, 1000);
 }, 3000);
-}));
+});
 
-documnet. addEventListener("click",function() {
+signal.addEventListener("click",function() {
 
   if (canClick == true) {
   
